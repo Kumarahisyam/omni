@@ -1,0 +1,9 @@
+source;share/omni_core/hook/pythonpath.ps1
+source;share/omni_core/hook/pythonpath.dsv
+source;share/omni_core/hook/pythonpath.sh
+source;share/omni_core/hook/ament_prefix_path.ps1
+source;share/omni_core/hook/ament_prefix_path.dsv
+source;share/omni_core/hook/ament_prefix_path.sh
+source;../../build/omni_core/share/omni_core/hook/pythonpath_develop.ps1
+source;../../build/omni_core/share/omni_core/hook/pythonpath_develop.dsv
+source;../../build/omni_core/share/omni_core/hook/pythonpath_develop.sh

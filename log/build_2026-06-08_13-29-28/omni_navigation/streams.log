@@ -1,0 +1,16 @@
+[4.346s] Invoking command in '/home/omni3/omni_robot_ws/build/omni_navigation': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_navigation/build --no-deps symlink_data
+[5.732s] running develop
+[6.718s] running egg_info
+[6.718s] writing omni_navigation.egg-info/PKG-INFO
+[6.720s] writing dependency_links to omni_navigation.egg-info/dependency_links.txt
+[6.721s] writing entry points to omni_navigation.egg-info/entry_points.txt
+[6.722s] writing requirements to omni_navigation.egg-info/requires.txt
+[6.722s] writing top-level names to omni_navigation.egg-info/top_level.txt
+[6.730s] reading manifest file 'omni_navigation.egg-info/SOURCES.txt'
+[6.735s] writing manifest file 'omni_navigation.egg-info/SOURCES.txt'
+[6.741s] running build_ext
+[6.743s] Creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni-navigation.egg-link (link to .)
+[6.752s] 
+[6.753s] Installed /home/omni3/omni_robot_ws/build/omni_navigation
+[6.754s] running symlink_data
+[7.013s] Invoked command in '/home/omni3/omni_robot_ws/build/omni_navigation' returned '0': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_navigation/build --no-deps symlink_data

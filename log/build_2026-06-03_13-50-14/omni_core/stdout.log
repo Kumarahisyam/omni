@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing omni_core.egg-info/PKG-INFO
+writing dependency_links to omni_core.egg-info/dependency_links.txt
+writing entry points to omni_core.egg-info/entry_points.txt
+writing requirements to omni_core.egg-info/requires.txt
+writing top-level names to omni_core.egg-info/top_level.txt
+reading manifest file 'omni_core.egg-info/SOURCES.txt'
+writing manifest file 'omni_core.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni-core.egg-link (link to .)
+
+Installed /home/omni3/omni_robot_ws/build/omni_core
+running symlink_data
+symbolically linking /home/omni3/omni_robot_ws/build/omni_core/resource/omni_core -> /home/omni3/omni_robot_ws/install/omni_core/share/ament_index/resource_index/packages
+symbolically linking /home/omni3/omni_robot_ws/build/omni_core/package.xml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core
+symbolically linking /home/omni3/omni_robot_ws/build/omni_core/launch/hardware.launch.py -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/launch
+symbolically linking /home/omni3/omni_robot_ws/build/omni_core/config/ekf.yaml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/config
+symbolically linking /home/omni3/omni_robot_ws/build/omni_core/scripts/serial_bridge.py -> /home/omni3/omni_robot_ws/install/omni_core/lib/omni_core

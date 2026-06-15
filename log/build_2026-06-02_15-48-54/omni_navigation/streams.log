@@ -1,0 +1,38 @@
+[5.508s] Invoking command in '/home/omni3/omni_robot_ws/src/omni_navigation': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omni_navigation build --build-base /home/omni3/omni_robot_ws/build/omni_navigation/build install --record /home/omni3/omni_robot_ws/build/omni_navigation/install.log --single-version-externally-managed install_data
+[7.376s] running egg_info
+[7.380s] creating ../../build/omni_navigation/omni_navigation.egg-info
+[7.382s] writing ../../build/omni_navigation/omni_navigation.egg-info/PKG-INFO
+[7.384s] writing dependency_links to ../../build/omni_navigation/omni_navigation.egg-info/dependency_links.txt
+[7.385s] writing entry points to ../../build/omni_navigation/omni_navigation.egg-info/entry_points.txt
+[7.388s] writing requirements to ../../build/omni_navigation/omni_navigation.egg-info/requires.txt
+[7.389s] writing top-level names to ../../build/omni_navigation/omni_navigation.egg-info/top_level.txt
+[7.391s] writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+[7.433s] reading manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+[7.440s] writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+[7.440s] running build
+[7.441s] running build_py
+[7.442s] creating /home/omni3/omni_robot_ws/build/omni_navigation/build
+[7.443s] creating /home/omni3/omni_robot_ws/build/omni_navigation/build/lib
+[7.444s] creating /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation
+[7.445s] copying omni_navigation/__init__.py -> /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation
+[7.445s] running install
+[7.447s] running install_lib
+[7.455s] creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation
+[7.456s] copying /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation/__init__.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation
+[7.457s] byte-compiling /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation/__init__.py to __init__.cpython-310.pyc
+[7.457s] running install_data
+[7.458s] creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index
+[7.459s] creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index
+[7.459s] creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+[7.460s] copying resource/omni_navigation -> /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+[7.461s] copying package.xml -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation
+[7.461s] creating /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+[7.462s] copying launch/navigation.launch.py -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+[7.463s] creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+[7.464s] copying scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+[7.465s] copying scripts/global_localization.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+[7.466s] running install_egg_info
+[7.467s] Copying ../../build/omni_navigation/omni_navigation.egg-info to /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info
+[7.468s] running install_scripts
+[7.601s] writing list of installed files to '/home/omni3/omni_robot_ws/build/omni_navigation/install.log'
+[7.872s] Invoked command in '/home/omni3/omni_robot_ws/src/omni_navigation' returned '0': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omni_navigation build --build-base /home/omni3/omni_robot_ws/build/omni_navigation/build install --record /home/omni3/omni_robot_ws/build/omni_navigation/install.log --single-version-externally-managed install_data

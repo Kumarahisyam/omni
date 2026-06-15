@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/omni_core/omni_core.egg-info
+writing ../../build/omni_core/omni_core.egg-info/PKG-INFO
+writing dependency_links to ../../build/omni_core/omni_core.egg-info/dependency_links.txt
+writing entry points to ../../build/omni_core/omni_core.egg-info/entry_points.txt
+writing requirements to ../../build/omni_core/omni_core.egg-info/requires.txt
+writing top-level names to ../../build/omni_core/omni_core.egg-info/top_level.txt
+writing manifest file '../../build/omni_core/omni_core.egg-info/SOURCES.txt'
+reading manifest file '../../build/omni_core/omni_core.egg-info/SOURCES.txt'
+writing manifest file '../../build/omni_core/omni_core.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/omni3/omni_robot_ws/build/omni_core/build
+creating /home/omni3/omni_robot_ws/build/omni_core/build/lib
+creating /home/omni3/omni_robot_ws/build/omni_core/build/lib/omni_core
+copying omni_core/__init__.py -> /home/omni3/omni_robot_ws/build/omni_core/build/lib/omni_core
+running install
+running install_lib
+creating /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni_core
+copying /home/omni3/omni_robot_ws/build/omni_core/build/lib/omni_core/__init__.py -> /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni_core
+byte-compiling /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni_core/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/omni3/omni_robot_ws/install/omni_core/share/ament_index
+creating /home/omni3/omni_robot_ws/install/omni_core/share/ament_index/resource_index
+creating /home/omni3/omni_robot_ws/install/omni_core/share/ament_index/resource_index/packages
+copying resource/omni_core -> /home/omni3/omni_robot_ws/install/omni_core/share/ament_index/resource_index/packages
+copying package.xml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core
+creating /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/launch
+copying launch/hardware.launch.py -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/launch
+creating /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/config
+copying config/ekf.yaml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/config
+creating /home/omni3/omni_robot_ws/install/omni_core/lib/omni_core
+copying scripts/serial_bridge.py -> /home/omni3/omni_robot_ws/install/omni_core/lib/omni_core
+running install_egg_info
+Copying ../../build/omni_core/omni_core.egg-info to /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni_core-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/omni3/omni_robot_ws/build/omni_core/install.log'

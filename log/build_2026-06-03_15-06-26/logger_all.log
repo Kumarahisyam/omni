@@ -1,0 +1,139 @@
+[0.671s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'omni_navigation']
+[0.671s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['omni_navigation'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff8d076cb0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8d223ca0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8d223ca0>>, mixin_verb=('build',))
+[1.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.842s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/omni3/omni_robot_ws'
+[1.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.843s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.843s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.843s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.843s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.844s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.844s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.844s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.844s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.895s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.896s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.897s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.898s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.899s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.901s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.902s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.902s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.902s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.902s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.902s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.903s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extensions ['ignore', 'ignore_ament_install']
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extension 'ignore'
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extension 'ignore_ament_install'
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extensions ['colcon_pkg']
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extension 'colcon_pkg'
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extensions ['colcon_meta']
+[1.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extension 'colcon_meta'
+[1.905s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extensions ['ros']
+[1.905s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_core) by extension 'ros'
+[1.916s] DEBUG:colcon.colcon_core.package_identification:Package 'src/omni_core' with type 'ros.ament_python' and name 'omni_core'
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extensions ['ignore', 'ignore_ament_install']
+[1.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extension 'ignore'
+[1.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extension 'ignore_ament_install'
+[1.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extensions ['colcon_pkg']
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extension 'colcon_pkg'
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extensions ['colcon_meta']
+[1.919s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extension 'colcon_meta'
+[1.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extensions ['ros']
+[1.920s] Level 1:colcon.colcon_core.package_identification:_identify(src/omni_navigation) by extension 'ros'
+[1.924s] DEBUG:colcon.colcon_core.package_identification:Package 'src/omni_navigation' with type 'ros.ament_python' and name 'omni_navigation'
+[1.924s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.925s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.925s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.925s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.925s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.074s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'omni_core' in 'src/omni_core'
+[2.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.077s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.091s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/omni3/omni_ws/install
+[2.093s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/omni3/ws_lidar/install
+[2.103s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[2.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.305s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_args' from command line to 'None'
+[2.305s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_target' from command line to 'None'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[2.306s] Level 5:colcon.colcon_core.verb:set package 'omni_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.306s] DEBUG:colcon.colcon_core.verb:Building package 'omni_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/omni3/omni_robot_ws/build/omni_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/omni3/omni_robot_ws/install/omni_navigation', 'merge_install': False, 'path': '/home/omni3/omni_robot_ws/src/omni_navigation', 'symlink_install': False, 'test_result_base': None}
+[2.307s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.310s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.311s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/omni3/omni_robot_ws/src/omni_navigation' with build type 'ament_python'
+[2.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_navigation', 'ament_prefix_path')
+[2.332s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/ament_prefix_path.ps1'
+[2.342s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/ament_prefix_path.dsv'
+[2.348s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/ament_prefix_path.sh'
+[2.354s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.354s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.786s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/omni3/omni_robot_ws/src/omni_navigation'
+[3.787s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.787s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.964s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/omni3/omni_robot_ws/src/omni_navigation': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omni_navigation build --build-base /home/omni3/omni_robot_ws/build/omni_navigation/build install --record /home/omni3/omni_robot_ws/build/omni_navigation/install.log --single-version-externally-managed install_data
+[7.879s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/omni3/omni_robot_ws/src/omni_navigation' returned '0': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/omni_navigation build --build-base /home/omni3/omni_robot_ws/build/omni_navigation/build install --record /home/omni3/omni_robot_ws/build/omni_navigation/install.log --single-version-externally-managed install_data
+[7.903s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation' for CMake module files
+[7.906s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation' for CMake config files
+[7.911s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation/lib'
+[7.911s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation/bin'
+[7.912s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation/lib/pkgconfig/omni_navigation.pc'
+[7.913s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages'
+[7.914s] Level 1:colcon.colcon_core.shell:create_environment_hook('omni_navigation', 'pythonpath')
+[7.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/pythonpath.ps1'
+[7.917s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/pythonpath.dsv'
+[7.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/hook/pythonpath.sh'
+[7.922s] Level 1:colcon.colcon_core.environment:checking '/home/omni3/omni_robot_ws/install/omni_navigation/bin'
+[7.922s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(omni_navigation)
+[7.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/package.ps1'
+[7.929s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/package.dsv'
+[7.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/package.sh'
+[7.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/package.bash'
+[7.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/package.zsh'
+[7.944s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/omni3/omni_robot_ws/install/omni_navigation/share/colcon-core/packages/omni_navigation)
+[7.946s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.947s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.948s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.949s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.976s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.976s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.976s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.102s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.104s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/omni3/omni_robot_ws/install/local_setup.ps1'
+[8.110s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/omni3/omni_robot_ws/install/_local_setup_util_ps1.py'
+[8.117s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/omni3/omni_robot_ws/install/setup.ps1'
+[8.125s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/omni3/omni_robot_ws/install/local_setup.sh'
+[8.132s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/omni3/omni_robot_ws/install/_local_setup_util_sh.py'
+[8.138s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/omni3/omni_robot_ws/install/setup.sh'
+[8.154s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/omni3/omni_robot_ws/install/local_setup.bash'
+[8.159s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/omni3/omni_robot_ws/install/setup.bash'
+[8.170s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/omni3/omni_robot_ws/install/local_setup.zsh'
+[8.175s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/omni3/omni_robot_ws/install/setup.zsh'

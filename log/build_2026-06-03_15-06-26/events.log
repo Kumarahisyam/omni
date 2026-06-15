@@ -1,0 +1,82 @@
+[0.000000] (-) TimerEvent: {}
+[0.001532] (-) JobUnselected: {'identifier': 'omni_core'}
+[0.002110] (omni_navigation) JobQueued: {'identifier': 'omni_navigation', 'dependencies': OrderedDict()}
+[0.002207] (omni_navigation) JobStarted: {'identifier': 'omni_navigation'}
+[0.099038] (-) TimerEvent: {}
+[0.199792] (-) TimerEvent: {}
+[0.301124] (-) TimerEvent: {}
+[0.401816] (-) TimerEvent: {}
+[0.502494] (-) TimerEvent: {}
+[0.603164] (-) TimerEvent: {}
+[0.703841] (-) TimerEvent: {}
+[0.804512] (-) TimerEvent: {}
+[0.905175] (-) TimerEvent: {}
+[1.005800] (-) TimerEvent: {}
+[1.106431] (-) TimerEvent: {}
+[1.207158] (-) TimerEvent: {}
+[1.307940] (-) TimerEvent: {}
+[1.408841] (-) TimerEvent: {}
+[1.510541] (-) TimerEvent: {}
+[1.611438] (-) TimerEvent: {}
+[1.712267] (-) TimerEvent: {}
+[1.813056] (-) TimerEvent: {}
+[1.913943] (-) TimerEvent: {}
+[2.015078] (-) TimerEvent: {}
+[2.115800] (-) TimerEvent: {}
+[2.216473] (-) TimerEvent: {}
+[2.317334] (-) TimerEvent: {}
+[2.418144] (-) TimerEvent: {}
+[2.519035] (-) TimerEvent: {}
+[2.620250] (-) TimerEvent: {}
+[2.721085] (-) TimerEvent: {}
+[2.821837] (-) TimerEvent: {}
+[2.922612] (-) TimerEvent: {}
+[3.023509] (-) TimerEvent: {}
+[3.124262] (-) TimerEvent: {}
+[3.224998] (-) TimerEvent: {}
+[3.325663] (-) TimerEvent: {}
+[3.426393] (-) TimerEvent: {}
+[3.527822] (-) TimerEvent: {}
+[3.629311] (-) TimerEvent: {}
+[3.651191] (omni_navigation) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/omni_navigation', 'build', '--build-base', '/home/omni3/omni_robot_ws/build/omni_navigation/build', 'install', '--record', '/home/omni3/omni_robot_ws/build/omni_navigation/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/omni3/omni_robot_ws/src/omni_navigation', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'omni3', 'LC_TIME': 'id_ID.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/omni3', 'OLDPWD': '/home/omni3', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'id_ID.UTF-8', 'SYSTEMD_EXEC_PID': '1755', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/omni3/omni_ws/install:/home/omni3/ws_lidar/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'omni3', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'omni3', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/omni3/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/omni3-raspi-ssd:@/tmp/.ICE-unix/1716,unix/omni3-raspi-ssd:/tmp/.ICE-unix/1716', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'id_ID.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8ae46c13_2fda_4ad1_857a_6623bbd76174', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'id_ID.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.67YYP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.109', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/omni3/omni_ws/install/omni_navigation:/home/omni3/omni_ws/install/omni_core:/home/omni3/ws_lidar/install/sllidar_ros2:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/omni3/omni_robot_ws/build/omni_navigation', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:/home/omni3/omni_ws/build/omni_navigation:/home/omni3/omni_ws/install/omni_navigation/lib/python3.10/site-packages:/home/omni3/omni_ws/build/omni_core:/home/omni3/omni_ws/install/omni_core/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/omni3/ws_lidar/install/sllidar_ros2'}, 'shell': False}
+[3.729516] (-) TimerEvent: {}
+[3.830371] (-) TimerEvent: {}
+[3.931115] (-) TimerEvent: {}
+[4.031879] (-) TimerEvent: {}
+[4.132729] (-) TimerEvent: {}
+[4.233828] (-) TimerEvent: {}
+[4.335678] (-) TimerEvent: {}
+[4.437478] (-) TimerEvent: {}
+[4.539045] (-) TimerEvent: {}
+[4.640277] (-) TimerEvent: {}
+[4.741320] (-) TimerEvent: {}
+[4.842082] (-) TimerEvent: {}
+[4.942754] (-) TimerEvent: {}
+[5.043514] (-) TimerEvent: {}
+[5.144231] (-) TimerEvent: {}
+[5.245067] (-) TimerEvent: {}
+[5.288336] (omni_navigation) StdoutLine: {'line': b'running egg_info\n'}
+[5.291651] (omni_navigation) StdoutLine: {'line': b'writing ../../build/omni_navigation/omni_navigation.egg-info/PKG-INFO\n'}
+[5.293224] (omni_navigation) StdoutLine: {'line': b'writing dependency_links to ../../build/omni_navigation/omni_navigation.egg-info/dependency_links.txt\n'}
+[5.294111] (omni_navigation) StdoutLine: {'line': b'writing entry points to ../../build/omni_navigation/omni_navigation.egg-info/entry_points.txt\n'}
+[5.294859] (omni_navigation) StdoutLine: {'line': b'writing requirements to ../../build/omni_navigation/omni_navigation.egg-info/requires.txt\n'}
+[5.295560] (omni_navigation) StdoutLine: {'line': b'writing top-level names to ../../build/omni_navigation/omni_navigation.egg-info/top_level.txt\n'}
+[5.304511] (omni_navigation) StdoutLine: {'line': b"reading manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'\n"}
+[5.308998] (omni_navigation) StdoutLine: {'line': b"writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'\n"}
+[5.309690] (omni_navigation) StdoutLine: {'line': b'running build\n'}
+[5.310119] (omni_navigation) StdoutLine: {'line': b'running build_py\n'}
+[5.311979] (omni_navigation) StdoutLine: {'line': b'running install\n'}
+[5.313284] (omni_navigation) StdoutLine: {'line': b'running install_lib\n'}
+[5.324221] (omni_navigation) StdoutLine: {'line': b'running install_data\n'}
+[5.326721] (omni_navigation) StdoutLine: {'line': b'copying scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation\n'}
+[5.327992] (omni_navigation) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.335583] (omni_navigation) StdoutLine: {'line': b"removing '/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.337884] (omni_navigation) StdoutLine: {'line': b'Copying ../../build/omni_navigation/omni_navigation.egg-info to /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info\n'}
+[5.345232] (-) TimerEvent: {}
+[5.346198] (omni_navigation) StdoutLine: {'line': b'running install_scripts\n'}
+[5.435057] (omni_navigation) StdoutLine: {'line': b"writing list of installed files to '/home/omni3/omni_robot_ws/build/omni_navigation/install.log'\n"}
+[5.445617] (-) TimerEvent: {}
+[5.546927] (-) TimerEvent: {}
+[5.567699] (omni_navigation) CommandEnded: {'returncode': 0}
+[5.635557] (omni_navigation) JobEnded: {'identifier': 'omni_navigation', 'rc': 0}
+[5.639878] (-) EventReactorShutdown: {}

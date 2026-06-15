@@ -1,0 +1,35 @@
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    sensor_timeout: 0.1
+    two_d_mode: true
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+    print_diagnostics: true
+    debug: false
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+
+    # ODOM0: Hanya percaya pada Kecepatan Linier (Vx, Vy) dari Encoder
+    odom0: /odom/unfiltered
+    odom0_config: [false, false, false, # Abaikan X, Y absolut karena roda selip
+                   false, false, false, # Abaikan orientasi dari encoder
+                   true,  true,  false, # PERCAYA: Vx, Vy
+                   false, false, false, # Abaikan V_yaw dari encoder
+                   false, false, false]
+    odom0_differential: false
+    odom0_relative: false
+
+    # IMU0: Hanya percaya pada Kecepatan Sudut Yaw dari Gyro
+    imu0: /imu/data_raw
+    imu0_config: [false, false, false,
+                  false, false, false, # Abaikan orientasi absolut (karena tidak pakai magnetometer)
+                  false, false, false,
+                  false, false, true,  # PERCAYA: Kecepatan rotasi Yaw (Gyro)
+                  false, false, false] # Abaikan Akselerasi linier (menghindari noise getaran motor)
+    imu0_differential: false
+    imu0_relative: true
+    imu0_remove_gravitational_acceleration: true

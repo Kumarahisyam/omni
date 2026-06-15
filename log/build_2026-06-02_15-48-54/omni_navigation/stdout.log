@@ -1,0 +1,36 @@
+running egg_info
+creating ../../build/omni_navigation/omni_navigation.egg-info
+writing ../../build/omni_navigation/omni_navigation.egg-info/PKG-INFO
+writing dependency_links to ../../build/omni_navigation/omni_navigation.egg-info/dependency_links.txt
+writing entry points to ../../build/omni_navigation/omni_navigation.egg-info/entry_points.txt
+writing requirements to ../../build/omni_navigation/omni_navigation.egg-info/requires.txt
+writing top-level names to ../../build/omni_navigation/omni_navigation.egg-info/top_level.txt
+writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+reading manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/omni3/omni_robot_ws/build/omni_navigation/build
+creating /home/omni3/omni_robot_ws/build/omni_navigation/build/lib
+creating /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation
+copying omni_navigation/__init__.py -> /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation
+running install
+running install_lib
+creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation
+copying /home/omni3/omni_robot_ws/build/omni_navigation/build/lib/omni_navigation/__init__.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation
+byte-compiling /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index
+creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index
+creating /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+copying resource/omni_navigation -> /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+copying package.xml -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation
+creating /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+copying launch/navigation.launch.py -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+copying scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+copying scripts/global_localization.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+running install_egg_info
+Copying ../../build/omni_navigation/omni_navigation.egg-info to /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/omni3/omni_robot_ws/build/omni_navigation/install.log'

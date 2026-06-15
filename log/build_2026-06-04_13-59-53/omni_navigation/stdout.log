@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/omni_navigation/omni_navigation.egg-info/PKG-INFO
+writing dependency_links to ../../build/omni_navigation/omni_navigation.egg-info/dependency_links.txt
+writing entry points to ../../build/omni_navigation/omni_navigation.egg-info/entry_points.txt
+writing requirements to ../../build/omni_navigation/omni_navigation.egg-info/requires.txt
+writing top-level names to ../../build/omni_navigation/omni_navigation.egg-info/top_level.txt
+reading manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+writing manifest file '../../build/omni_navigation/omni_navigation.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+running install_egg_info
+removing '/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/omni_navigation/omni_navigation.egg-info to /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni_navigation-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/omni3/omni_robot_ws/build/omni_navigation/install.log'

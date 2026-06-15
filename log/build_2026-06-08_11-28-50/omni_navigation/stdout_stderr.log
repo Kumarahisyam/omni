@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing omni_navigation.egg-info/PKG-INFO
+writing dependency_links to omni_navigation.egg-info/dependency_links.txt
+writing entry points to omni_navigation.egg-info/entry_points.txt
+writing requirements to omni_navigation.egg-info/requires.txt
+writing top-level names to omni_navigation.egg-info/top_level.txt
+reading manifest file 'omni_navigation.egg-info/SOURCES.txt'
+writing manifest file 'omni_navigation.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni-navigation.egg-link (link to .)
+
+Installed /home/omni3/omni_robot_ws/build/omni_navigation
+running symlink_data
+symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/resource/omni_navigation -> /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/package.xml -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation
+symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/launch/navigation.launch.py -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/scripts/global_localization.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation

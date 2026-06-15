@@ -1,0 +1,21 @@
+[4.813s] Invoking command in '/home/omni3/omni_robot_ws/build/omni_navigation': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_navigation/build --no-deps symlink_data --force
+[6.232s] running develop
+[7.241s] running egg_info
+[7.241s] writing omni_navigation.egg-info/PKG-INFO
+[7.243s] writing dependency_links to omni_navigation.egg-info/dependency_links.txt
+[7.244s] writing entry points to omni_navigation.egg-info/entry_points.txt
+[7.245s] writing requirements to omni_navigation.egg-info/requires.txt
+[7.245s] writing top-level names to omni_navigation.egg-info/top_level.txt
+[7.254s] reading manifest file 'omni_navigation.egg-info/SOURCES.txt'
+[7.258s] writing manifest file 'omni_navigation.egg-info/SOURCES.txt'
+[7.265s] running build_ext
+[7.266s] Creating /home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages/omni-navigation.egg-link (link to .)
+[7.269s] 
+[7.270s] Installed /home/omni3/omni_robot_ws/build/omni_navigation
+[7.270s] running symlink_data
+[7.271s] symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/resource/omni_navigation -> /home/omni3/omni_robot_ws/install/omni_navigation/share/ament_index/resource_index/packages
+[7.271s] symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/package.xml -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation
+[7.272s] symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/launch/navigation.launch.py -> /home/omni3/omni_robot_ws/install/omni_navigation/share/omni_navigation/launch
+[7.273s] symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/scripts/fuzzy_sfm.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+[7.274s] symbolically linking /home/omni3/omni_robot_ws/build/omni_navigation/scripts/global_localization.py -> /home/omni3/omni_robot_ws/install/omni_navigation/lib/omni_navigation
+[7.463s] Invoked command in '/home/omni3/omni_robot_ws/build/omni_navigation' returned '0': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_navigation/build --no-deps symlink_data --force

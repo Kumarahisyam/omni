@@ -1,0 +1,21 @@
+[3.311s] Invoking command in '/home/omni3/omni_robot_ws/build/omni_core': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_core/build --no-deps symlink_data --force
+[4.752s] running develop
+[5.746s] running egg_info
+[5.747s] writing omni_core.egg-info/PKG-INFO
+[5.748s] writing dependency_links to omni_core.egg-info/dependency_links.txt
+[5.749s] writing entry points to omni_core.egg-info/entry_points.txt
+[5.749s] writing requirements to omni_core.egg-info/requires.txt
+[5.750s] writing top-level names to omni_core.egg-info/top_level.txt
+[5.758s] reading manifest file 'omni_core.egg-info/SOURCES.txt'
+[5.762s] writing manifest file 'omni_core.egg-info/SOURCES.txt'
+[5.769s] running build_ext
+[5.770s] Creating /home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages/omni-core.egg-link (link to .)
+[5.775s] 
+[5.775s] Installed /home/omni3/omni_robot_ws/build/omni_core
+[5.776s] running symlink_data
+[5.776s] symbolically linking /home/omni3/omni_robot_ws/build/omni_core/resource/omni_core -> /home/omni3/omni_robot_ws/install/omni_core/share/ament_index/resource_index/packages
+[5.777s] symbolically linking /home/omni3/omni_robot_ws/build/omni_core/package.xml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core
+[5.777s] symbolically linking /home/omni3/omni_robot_ws/build/omni_core/launch/hardware.launch.py -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/launch
+[5.778s] symbolically linking /home/omni3/omni_robot_ws/build/omni_core/config/ekf.yaml -> /home/omni3/omni_robot_ws/install/omni_core/share/omni_core/config
+[5.779s] symbolically linking /home/omni3/omni_robot_ws/build/omni_core/scripts/serial_bridge.py -> /home/omni3/omni_robot_ws/install/omni_core/lib/omni_core
+[5.934s] Invoked command in '/home/omni3/omni_robot_ws/build/omni_core' returned '0': PYTHONPATH=/home/omni3/omni_robot_ws/build/omni_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/omni3/omni_robot_ws/install/omni_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/omni3/omni_robot_ws/build/omni_core/build --no-deps symlink_data --force
